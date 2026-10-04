@@ -109,6 +109,10 @@ alias config-hypr='cd ~/.config/hypr/ && tree'
 alias browse="find -not -executable | fzf --preview='bat --color=always {}'"
 alias fuzzy='browse | xargs -r nvim'
 
+alias conflict-find="find ~/ABYSS -type f -name '*.sync-conflict-*'"
+conflict-diff() { nvim -d "${1%.sync-conflict*}.json" "$1"; }
+conflict-approve() { mv "$1" "${1%.sync-conflict*}.json"; }
+
 # Usage of alias `clip`
 # --------------------------------
 # echo "..." | clip
