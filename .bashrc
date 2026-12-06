@@ -89,6 +89,7 @@ alias neofetch='fastfetch'
 alias python='python3'
 alias icat="kitten icat"
 alias diff='diff --color=always --unified'
+alias objdump='objdump -M intel'
 alias rm='trash -v'
 alias nmtui="NEWT_COLORS=\$(tr '\n' ' ' < ~/.nmtui-palette) nmtui"
 alias open=xdg-open
@@ -97,14 +98,13 @@ alias ..='cd ..'
 alias ...='cd ../..'
 alias ....='cd ../../..'
 
-alias dua='du -ah -d1 | sort -hr'
+alias dua='sudo du -ah -d1 | sort -h'
 alias cdj='cd "$(fd -HL --type d | fzf-tmux -p)"'
 alias bashrc='nvim ~/.bashrc'
 alias source-bashrc='source ~/.bashrc'
 alias source-tmux='tmux source-file ~/.tmux.conf'
 alias source-env='source .env/bin/activate'
 alias config-nvim='cd ~/.config/nvim/ && tree'
-alias config-tmux='nvim ~/.tmux.conf'
 alias config-hypr='cd ~/.config/hypr/ && tree'
 alias browse="find -not -executable | fzf --preview='bat --color=always {}'"
 alias fuzzy='browse | xargs -r nvim'
