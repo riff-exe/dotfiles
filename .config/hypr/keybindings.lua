@@ -48,7 +48,7 @@ hl.bind(subMod .. " + SHIFT + B", hl.dsp.exec_cmd("~/.config/hypr/scripts/wp_cha
 
 
 -- Custom Scripts
-hl.bind(subMod .. " + G", hl.dsp.exec_cmd("sh -c 'pkill gammastep || gammastep -O 3400&'")) -- 4200 even in waybar
+hl.bind(subMod .. " + G", hl.dsp.exec_cmd("~/.config/hypr/scripts/toggle_reading_mode.sh"))
 hl.bind(subMod .. " + N", hl.dsp.exec_cmd("$file_manager"))
 hl.bind(subMod .. " + grave", hl.dsp.exec_cmd("alacritty -T Scratchpad -e nvim ~/Documents/temp-scratchpad.md"))
 

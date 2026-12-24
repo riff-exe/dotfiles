@@ -80,10 +80,10 @@
     "custom/gammastep": {
         "format": "{}",
         "tooltip": false,
-        "exec": "pgrep -x gammastep >/dev/null && echo \"<big>󰖚</big> \" || echo \"<big>󰖙</big> \"",
-        "on-click": "pkill gammastep || gammastep -O 3400&",   // 3400 even in hyprconf
-        "interval": 2,
-        // "return-type": "string",
+		"exec": "if [ -f /tmp/READING_MODE_ENABLED ]; then echo \"<big>󰖚</big> \"; else echo \"<big>󰖙</big> \"; fi",
+        "on-click": "/home/riff/.config/hypr/scripts/toggle_reading_mode.sh",
+        "signal": 8,
+        "interval": "once",
     },
     "battery": {
 		"interval": 2,
