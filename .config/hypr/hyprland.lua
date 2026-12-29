@@ -50,8 +50,10 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 	hl.exec_cmd("~/.config/hypr/scripts/dynamic-borders.sh")
+	hl.exec_cmd("wl-gammactl-rust -c 0.85 -g 0.75 -s 1.14 -t 6500 &")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")
+
 	-- GTK Themes
 	-- Catppuccin Theme Setup Guide: https://github.com/catppuccin/gtk/blob/main/docs/USAGE.md
 	hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-theme \"catppuccin-mocha-lavender-standard+default\"")
